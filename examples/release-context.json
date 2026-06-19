@@ -1,0 +1,11 @@
+{
+  "service": "payments-api",
+  "lines_changed": 920,
+  "test_failures_last_30_days": 3,
+  "recent_incidents": 1,
+  "touches_database": true,
+  "touches_auth": false,
+  "customer_facing": true,
+  "current_error_budget_burn": 0.42,
+  "business_event_active": false
+}
